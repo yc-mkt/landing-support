@@ -7,7 +7,7 @@
   var TARGET_PATH = '/robot';
   var PAGE_ID = ''; // 식스샵 페이지를 만든 뒤 'page숫자' 입력
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261201-07';
+  var VER = '20261201-08';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var SMART = 'https://www.ycgroup.co.kr/smart-factory-2027';
@@ -46,12 +46,12 @@
 
   function html() {
     return '' +
-    '<div class="bar"><div class="w">2027 로봇 지원사업 사전 상담 <span>2026년도 공고 기준</span></div></div>' +
+    '<div class="bar"><div class="w">2027 로봇 지원사업 사전 상담 <span>곧 공고가 나옵니다 (12월 예정)</span></div></div>' +
     '<section class="hero"><img src="' + BASE + 'img/hero.jpg" alt="협동로봇 두 대가 강관을 용접하는 현장"><div class="shade"></div><div class="w hero-in">' +
-      '<p class="kick">2026년도 로봇활용 제조혁신 지원사업 기준</p><h1>로봇 도입비<br>정부지원 최대 2.5억 원</h1>' +
-      '<p class="sub">머신텐딩부터 용접·검사·적재까지.<br>우리 공정에 로봇이 맞는지 먼저 확인하세요.</p>' +
+      '<p class="kick">로봇 도입비 정부지원 최대 2.5억 원</p><h1>2027 로봇활용 제조혁신<br>지원사업, 지금 준비하세요</h1>' +
+      '<p class="sub">머신텐딩부터 용접·검사·적재까지.<br>로봇 도입에 필요한 비용, 얼마나 줄일 수 있는지 상담받으세요.</p>' +
       cta('우리 공정 로봇 진단 신청', 'inv') +
-      '<dl class="nums"><div><dt>과제당 정부지원</dt><dd>최대 2.5억</dd></div><div><dt>총사업비 대비</dt><dd>최대 50%</dd></div><div><dt>우대 가점</dt><dd>최대 6점</dd></div></dl>' +
+      '<dl class="nums"><div><dt>과제당 정부지원</dt><dd>최대 2.5억</dd></div><div><dt>총사업비 대비</dt><dd>최대 50%</dd></div><div><dt>우대 가점(2026년 기준)</dt><dd>최대 6점</dd></div></dl>' +
     '</div></section>' +
 
     '<section class="s" id="process"><div class="w"><p class="kick">YC가 잘하는 9개 공정</p><h2>우리 공장의 이 작업,<br>로봇으로 구축할 수 있습니다</h2><div class="cards">' +
