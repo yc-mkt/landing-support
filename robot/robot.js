@@ -7,7 +7,7 @@
   var TARGET_PATH = '/robot';
   var PAGE_ID = ''; // 식스샵 페이지를 만든 뒤 'page숫자' 입력
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261201-06';
+  var VER = '20261201-07';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var SMART = 'https://www.ycgroup.co.kr/smart-factory-2027';
@@ -32,12 +32,12 @@
   ];
   var CHECK = ['국내 중소·중견 제조기업', '로봇 설치 장소의 공장등록증 보유', '국세·지방세 완납', '금융기관 채무불이행 없음', '이미 지원받은 내용과 겹치지 않음', '정부 지원사업 참여제한 중이 아님'];
   var FAQ = [
-    ['지금 신청할 수 있나요?', '2026년 접수는 2026년 1월 22일에 끝났습니다. 다음 공고에 맞춰 공정 진단과 서류 준비를 미리 진행합니다.'],
-    ['로봇 본체만 살 수 있나요?', '공정 자동화 시스템 단위로 심사합니다. 그리퍼, 주변설비, 안전설비까지 함께 설계합니다.'],
-    ['10년 넘은 로봇 교체도 되나요?', '2026년 기준, 내용연수 10년 이상인 로봇의 교체도 대상입니다. 노후 증빙자료가 필요합니다.'],
-    ['공장이 두 곳이면 어떻게 하나요?', '사업자번호로 구분되는 사업장별로 신청합니다. 종된 사업장도 가능합니다.'],
-    ['외산 로봇도 되나요?', '2026년 공고문에 국산·외산 제한 문구는 없습니다. 공고별 관리지침에서 최종 확인합니다.'],
-    ['스마트공장과 같이 받을 수 있나요?', '2026년 공고 기준, 정부형 스마트공장 등과 동시수행이 가능합니다. 같은 설비·SW를 두 사업에 중복 편성할 수 없으며 다음 공고에서 다시 확인합니다.']
+    ['지금 신청할 수 있나요?', '2026년 접수는 2026년 1월 22일에 끝났습니다. 2027년은 2026년 12월 공고, 2027년 1월까지 접수 예정입니다. (중소벤처기업부 공고 제2026-620호, 일정은 변경될 수 있음)'],
+    ['로봇 본체만 살 수 있나요?', '지원 대상은 로봇자동화시스템 설치입니다. 2026년 공고 기준 로봇 본체, 그리퍼, 주변설비, 전기장비, 안전설비가 사업비에 포함됩니다.'],
+    ['10년 넘은 로봇 교체도 되나요?', '2026년 공고 기준, 내용연수 10년 이상인 로봇을 신규 로봇으로 교체하는 경우도 대상입니다. 노후 증빙자료가 필요합니다.'],
+    ['공장이 두 곳이면 어떻게 하나요?', '2026년 공고 기준, 사업자번호로 구분되는 사업장별로 신청합니다. 종된 사업장은 사업자단위과세 적용 종된 사업장 명세를 제출하면 신청할 수 있습니다.'],
+    ['외산 로봇도 되나요?', '2026년 공고문에 국산·외산 제한 문구는 없습니다. 다음 공고와 관리지침에서 다시 확인합니다.'],
+    ['스마트공장과 같이 받을 수 있나요?', '2026년 공고 기준, 정부형 스마트공장 등과 동시수행이 가능합니다. 이미 지원받은 내용과 유사하거나 중복되면 제외됩니다. 2027년은 로봇 공고에서 다시 확인합니다.']
   ];
 
   function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
@@ -62,7 +62,7 @@
 
     '<section class="s alt" id="weld"><div class="w"><p class="kick">용접 특화</p><h2>사람 구하기 가장 어려운 용접,<br>방식별로 준비돼 있습니다</h2><div class="cards four">' + WELD.map(function (x) { return '<article class="card"><img src="' + BASE + 'img/' + x[0] + '.jpg" alt="' + x[1] + '" loading="lazy"><div class="cb"><h3>' + x[1] + '</h3><p>' + x[2] + '</p></div></article>'; }).join('') + '</div><div class="c">' + cta('용접 자동화 상담하기') + '</div></div></section>' +
 
-    '<section class="s dark" id="calc"><div class="w"><h2>얼마까지 지원받을 수 있나요?</h2><div class="max"><div><span>정부지원금</span><b>최대 2.5억 원</b></div><div><span>지원비율</span><b>최대 50%</b></div><div><span>최대 지원 시 총사업비</span><b>5억 원</b></div></div><p class="note">중소벤처기업부 공고 제2025-627호 「2026년도 로봇활용 제조혁신 지원사업 공고」 기준, 부가세 별도. 사업비 심의에 따라 조정될 수 있습니다.</p></div></section>' +
+    '<section class="s dark" id="calc"><div class="w"><h2>얼마까지 지원받을 수 있나요?</h2><div class="max"><div><span>정부지원금</span><b>최대 2.5억 원</b></div><div><span>지원비율</span><b>최대 50%</b></div><div><span>최대 지원 시 총사업비</span><b>5억 원</b></div></div><p class="note">중소벤처기업부 공고 제2025-627호 「2026년도 로봇활용 제조혁신 지원사업 공고」 기준. 총사업비의 50% 이상은 기업 부담이며 부가세는 별도입니다. 지원금은 사업비 심의에 따라 조정될 수 있습니다.</p></div></section>' +
 
     '<section class="s"><div class="w"><h2>새로 도입해도,<br>낡은 로봇을 바꿔도</h2><div class="three">' +
       '<div class="box"><h3>신규 도입</h3><p>생산성·품질 향상,<br>산업재해 감소 목적의 로봇 도입</p></div>' +
@@ -83,17 +83,17 @@
       '</div><p class="cr" id="yr-cr" aria-live="polite"></p><div class="c">' + cta('신청 자격 확인받기') + '</div>' +
       '<h3 class="mt">가점 항목 (항목당 2점, 최대 6점)</h3><ul class="tags"><li>뿌리기업</li><li>스마트그린산업단지 입주</li><li>로봇 엔지니어링 컨설팅 수행</li><li>지능형 공정모델 활용</li><li>글로벌 강소기업 1,000+</li><li>국내복귀기업</li><li>특별재난 산불 피해기업</li></ul></div></section>' +
 
-    '<section class="s alt"><div class="w"><h2>진단부터 완료보고까지 한 팀으로</h2><ol class="step"><li><b>현장 진단</b>공정 영상과 작업 시간을 보고 로봇 적용 판단</li><li><b>사전 검증</b>Ency Robot(OLP)으로 동선·간섭·작업 시간 시뮬레이션</li><li><b>설계·구축</b>그리퍼·지그·전장·안전설비와 현장 설치</li><li><b>사업 관리</b>사업계획서, 정산, 완료보고</li></ol></div></section>' +
+    '<section class="s alt"><div class="w"><h2>진단부터 완료보고까지 한 팀으로</h2><ol class="step"><li><b>현장 진단</b>공정과 작업 시간을 보고 로봇 적용 판단</li><li><b>사전 검증</b>Ency Robot(OLP)으로 동선·간섭·작업 시간 시뮬레이션</li><li><b>설계·구축</b>그리퍼·지그·전장·안전설비와 현장 설치</li><li><b>사업 관리</b>사업계획서, 정산, 완료보고</li></ol></div></section>' +
 
     '<section class="s"><div class="w"><h2>2026년에는 이렇게 진행됐습니다</h2><div class="tb"><table>' + rows([
-      ['공고·접수 시작', '2025년 12월 9일'], ['접수 마감', '2026년 1월 22일 17시'], ['평가', '서류 → 서면 → 발표 → 현장·사업비'], ['협약·구축', '협약일 ~ 2026년 11월'], ['의무', '로봇 자동화 교육 1회 이상 수료']
+      ['공고·접수 시작', '2025년 12월 9일'], ['접수 마감', '2026년 1월 22일 17시'], ['평가', '서류 검토 → 서면평가 → 발표평가 → 현장평가·사업비 심의'], ['협약·구축', '협약일 ~ 2026년 11월'], ['의무', '로봇 자동화 교육 1회 이상 수료']
     ]) + '</table></div><h3 class="mt">미리 준비할 서류</h3><ul class="tags"><li>공장등록증</li><li>최근 2개년 재무제표</li><li>사업자등록증명원</li><li>국세·지방세 완납증명</li><li>기업규모 확인서</li><li>견적서·비교견적</li><li>공정 동영상 (2분 이내)</li></ul><p class="note"><a href="' + NOTICE + '" target="_blank" rel="noopener">2026년 공고 원문 보기</a></p></div></section>' +
 
     '<section class="s faq"><div class="w"><h2>자주 묻는 질문</h2>' + FAQ.map(function (f) { return '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>'; }).join('') + '</div></section>' +
 
     '<section class="s alt" id="smart"><div class="w"><p class="kick">로봇과 함께 준비</p><h2>스마트공장도<br>동시에 받을 수 있습니다</h2><div class="three two2"><div class="box"><h3>로봇활용 제조혁신</h3><p class="big">최대 2.5억 원</p><p>로봇, 주변설비, 전기·안전설비</p></div><div class="box"><h3>스마트공장 구축지원</h3><p class="big">최대 2억 원</p><p>Smart Line(MES), 현장 단말, 설비 연동</p><p><a class="sub-btn" data-smart href="' + SMART + '" target="_blank" rel="noopener">2027 스마트공장 지원사업 보기</a></p></div></div><p class="note">로봇·동시수행은 2026년 로봇사업 공고, 스마트공장은 2027년 정부일반형 공고 기준. 같은 설비·SW는 중복 편성할 수 없으며, 다음 공고에서 다시 확인합니다.</p></div></section>' +
 
-    '<section class="s end"><div class="w"><h2>공정 영상 하나면<br>진단이 빨라집니다</h2>' + cta('로봇 진단 신청', 'inv') + '<p class="tel">문의 010-8698-1235 · hyj@ycgroup.co.kr</p></div></section>' +
+    '<section class="s end"><div class="w"><h2>우리 공정에 맞는 로봇,<br>먼저 확인하세요</h2>' + cta('로봇 진단 신청', 'inv') + '<p class="tel">문의 010-8698-1235 · hyj@ycgroup.co.kr</p></div></section>' +
     '<div class="mob">' + cta('로봇 진단 신청') + '</div>';
   }
 
