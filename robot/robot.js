@@ -7,7 +7,7 @@
   var TARGET_PATH = '/robot';
   var PAGE_ID = ''; // 식스샵 페이지를 만든 뒤 'page숫자' 입력
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261201-03';
+  var VER = '20261201-04';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var NOTICE = 'https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1063884&parentSeq=1063884';
@@ -55,12 +55,12 @@
 
   function html() {
     return '' +
-    '<div class="bar"><div class="w">2027 로봇 지원사업 사전 상담 <span>2026년 공고 기준</span></div></div>' +
+    '<div class="bar"><div class="w">2027 로봇 지원사업 사전 상담 <span>2026년도 공고 기준</span></div></div>' +
     '<section class="hero"><img src="' + BASE + 'img/hero.jpg" alt="협동로봇 두 대가 강관을 용접하는 현장"><div class="shade"></div><div class="w hero-in">' +
-      '<p class="kick">로봇활용 제조혁신 지원사업</p><h1>로봇 도입비의 절반,<br>정부가 최대 2.5억 원까지</h1>' +
+      '<p class="kick">2026년도 로봇활용 제조혁신 지원사업 기준</p><h1>로봇 도입비<br>정부지원 최대 2.5억 원</h1>' +
       '<p class="sub">머신텐딩부터 용접·검사·적재까지.<br>우리 공정에 로봇이 맞는지 먼저 확인하세요.</p>' +
       cta('우리 공정 로봇 진단 신청') +
-      '<dl class="nums"><div><dt>총사업비 대비</dt><dd>50%</dd></div><div><dt>과제당 최대</dt><dd>2.5억 원</dd></div><div><dt>2026년 선정 규모</dt><dd>180개 내외</dd></div></dl>' +
+      '<dl class="nums"><div><dt>과제당 정부지원</dt><dd>최대 2.5억</dd></div><div><dt>총사업비 대비</dt><dd>최대 50%</dd></div><div><dt>우대 가점</dt><dd>최대 6점</dd></div></dl>' +
     '</div></section>' +
 
     '<section class="s" id="process"><div class="w"><p class="kick">YC가 잘하는 9개 공정</p><h2>우리 공장의 이 작업,<br>로봇으로 구축할 수 있습니다</h2><div class="cards">' +
@@ -74,9 +74,7 @@
     '<section class="s" id="ref"><div class="w"><p class="kick">로봇 SI 협력 파트너 올댓오토메이션</p><h2>정부 로봇 지원사업<br>공급기업 참여 8건</h2><div class="tb gov"><table>' + GOV.map(function (g) { return '<tr><th scope="row">' + g[0] + '</th><td>' + g[1] + '</td><td><b>' + g[2] + '</b></td></tr>'; }).join('') + '</table></div><p class="note">협력 파트너의 협약연도·공급기업 참여 기준 (YC코퍼레이션과 MOU 체결). 2026년 과제는 협약 기준입니다.</p>' +
     '<h3 class="mt">협력 파트너 거래·협력업체 등록</h3><ul class="tags"><li>한화오션</li><li>삼성중공업</li><li>셰플러코리아</li><li>NSK-KOREA</li><li>한화모멘텀</li><li>DN솔루션즈</li><li>스맥</li></ul><h3 class="mt">기술·인증</h3><ul class="tags"><li>특허 등록 5건</li><li>특허 출원 2건</li><li>ISO 9001·14001·45001</li><li>벤처기업</li><li>기업부설연구소</li><li>뿌리기업</li><li>소재부품장비 전문기업</li><li>한화로보틱스 경남 총판</li></ul></div></section>' +
 
-    '<section class="s dark" id="calc"><div class="w two"><div><h2>얼마까지<br>지원받을 수 있나요?</h2><label class="rl" for="yr-range">총사업비 (예시) <b id="yr-t"></b></label><input id="yr-range" type="range" min="0.5" max="8" step="0.5" value="5"><div class="rs"><span>5천만 원</span><span>8억 원</span></div></div>' +
-      '<div class="res"><div><span>정부지원</span><b id="yr-g"></b></div><div><span>기업부담</span><b id="yr-c"></b></div></div></div>' +
-      '<div class="w"><p class="note">2026년 공고 기준, 부가세 별도. 사업비 심의에 따라 조정될 수 있습니다.</p></div></section>' +
+    '<section class="s dark" id="calc"><div class="w"><h2>얼마까지 지원받을 수 있나요?</h2><div class="max"><div><span>정부지원금</span><b>최대 2.5억 원</b></div><div><span>지원비율</span><b>최대 50%</b></div><div><span>최대 지원 시 총사업비</span><b>5억 원</b></div></div><p class="note">중소벤처기업부 공고 제2025-627호 「2026년도 로봇활용 제조혁신 지원사업 공고」 기준, 부가세 별도. 사업비 심의에 따라 조정될 수 있습니다.</p></div></section>' +
 
     '<section class="s"><div class="w"><h2>새로 도입해도,<br>낡은 로봇을 바꿔도</h2><div class="three">' +
       '<div class="box"><h3>신규 도입</h3><p>생산성·품질 향상,<br>산업재해 감소 목적의 로봇 도입</p></div>' +
@@ -88,8 +86,8 @@
       ['주변설비', '컨베이어, 지그, 팔레트'],
       ['전기장비', 'PLC, 제어판넬, 전장박스'],
       ['안전설비', '안전펜스, 안전센서, 라이트커튼'],
-      ['설치비', '인건비·운반비 (총사업비 15% 이내)'],
-      ['SW', '일반형은 기본 구동 라이선스만, AI형은 AI SW 총사업비 15% 이내'],
+      ['설치비', '인건비·운반비 (총사업비의 최대 15%)'],
+      ['SW', '일반형은 기본 구동 라이선스만, AI형은 AI SW 총사업비의 최대 15%'],
       ['필수 비용', '감리·정산 수수료']
     ]) + '</table></div><p class="note">2026년 공고 기준</p></div></section>' +
 
@@ -100,7 +98,7 @@
 
     '<section class="s alt"><div class="w"><h2>진단부터 감리까지 한 팀으로</h2><ol class="step"><li><b>현장 진단</b>공정 영상과 작업 시간을 보고 로봇 적용 판단</li><li><b>사전 검증</b>Ency Robot(OLP)으로 동선·간섭·작업 시간 시뮬레이션</li><li><b>설계·구축</b>그리퍼·지그·전장·안전설비와 현장 설치</li><li><b>사업 관리</b>사업계획서, 감리·정산, 완료보고</li></ol></div></section>' +
 
-    '<section class="s"><div class="w"><h2>MES는 스마트공장,<br>로봇은 로봇 사업으로</h2><div class="three two2"><div class="box"><h3>스마트공장 구축지원</h3><p>Smart Line(MES), 현장 단말, 설비 연동</p></div><div class="box"><h3>로봇활용 제조혁신</h3><p>로봇, 주변설비, 전기·안전설비</p></div></div><p class="note">2026년 공고 기준 동시수행 가능. 같은 설비·SW는 중복 편성할 수 없으며, 다음 공고에서 다시 확인합니다.</p></div></section>' +
+    '<section class="s"><div class="w"><h2>MES는 스마트공장,<br>로봇은 로봇 사업으로</h2><div class="three two2"><div class="box"><h3>스마트공장 구축지원</h3><p class="big">최대 2억 원</p><p>Smart Line(MES), 현장 단말, 설비 연동</p></div><div class="box"><h3>로봇활용 제조혁신</h3><p class="big">최대 2.5억 원</p><p>로봇, 주변설비, 전기·안전설비</p></div></div><p class="note">스마트공장은 2027년 정부일반형 공고, 로봇은 2026년 공고 기준. 동시수행은 2026년 로봇사업 공고 기준으로 가능합니다. 같은 설비·SW는 중복 편성할 수 없으며, 다음 공고에서 다시 확인합니다.</p></div></section>' +
 
     '<section class="s alt"><div class="w"><h2>2026년에는 이렇게 진행됐습니다</h2><div class="tb"><table>' + rows([
       ['공고·접수 시작', '2025년 12월 9일'], ['접수 마감', '2026년 1월 22일 17시'], ['평가', '서류 → 서면 → 발표 → 현장·사업비'], ['협약·구축', '협약일 ~ 2026년 11월'], ['의무', '로봇 자동화 교육 1회 이상 수료']
@@ -112,10 +110,6 @@
     '<div class="mob">' + cta('로봇 진단 신청') + '</div>';
   }
 
-  function won(x) { // 억 단위
-    var man = Math.round(x * 10000), e = Math.floor(man / 10000), m = man % 10000;
-    return (e ? e + '억' : '') + (e && m ? ' ' : '') + (m ? m.toLocaleString('ko-KR') + '만' : '') + ' 원';
-  }
   function utm(a) { // Shadow DOM 안이라 공용 UTM 스크립트가 닿지 않아 직접 붙인다
     var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'], s = {}, q = new URLSearchParams(location.search);
     try { s = JSON.parse(sessionStorage.getItem('yc_utm') || '{}'); } catch (e) {}
@@ -125,8 +119,6 @@
   }
   function wire(r) {
     var $ = function (i) { return r.getElementById(i); };
-    function calc() { var t = +$('yr-range').value, g = Math.min(t / 2, 2.5); $('yr-t').textContent = won(t); $('yr-g').textContent = won(g) + (t >= 5 ? ' (한도)' : ''); $('yr-c').textContent = won(t - g); }
-    $('yr-range').addEventListener('input', calc); calc();
     function chk() { var n = r.querySelectorAll('.chk input:checked').length; $('yr-cr').textContent = n === CHECK.length ? '기본 요건을 모두 갖추셨습니다. 공정 진단으로 이어가세요.' : n ? (CHECK.length - n) + '개 항목은 상담에서 확인해 드립니다.' : ''; }
     r.querySelectorAll('.chk input').forEach(function (i) { i.addEventListener('change', chk); });
     r.querySelectorAll('[data-form]').forEach(function (a) { utm(a); a.addEventListener('click', function () { utm(a); if (window.gtag) window.gtag('event', 'robot_form_click'); }); });
