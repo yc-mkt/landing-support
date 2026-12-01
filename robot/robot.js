@@ -7,7 +7,7 @@
   var TARGET_PATH = '/robot';
   var PAGE_ID = ''; // 식스샵 페이지를 만든 뒤 'page숫자' 입력
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261201-02';
+  var VER = '20261201-03';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var NOTICE = 'https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1063884&parentSeq=1063884';
@@ -74,7 +74,7 @@
     '<section class="s" id="ref"><div class="w"><p class="kick">로봇 SI 협력 파트너 올댓오토메이션</p><h2>정부 로봇 지원사업<br>공급기업 참여 8건</h2><div class="tb gov"><table>' + GOV.map(function (g) { return '<tr><th scope="row">' + g[0] + '</th><td>' + g[1] + '</td><td><b>' + g[2] + '</b></td></tr>'; }).join('') + '</table></div><p class="note">협력 파트너의 협약연도·공급기업 참여 기준 (YC코퍼레이션과 MOU 체결). 2026년 과제는 협약 기준입니다.</p>' +
     '<h3 class="mt">협력 파트너 거래·협력업체 등록</h3><ul class="tags"><li>한화오션</li><li>삼성중공업</li><li>셰플러코리아</li><li>NSK-KOREA</li><li>한화모멘텀</li><li>DN솔루션즈</li><li>스맥</li></ul><h3 class="mt">기술·인증</h3><ul class="tags"><li>특허 등록 5건</li><li>특허 출원 2건</li><li>ISO 9001·14001·45001</li><li>벤처기업</li><li>기업부설연구소</li><li>뿌리기업</li><li>소재부품장비 전문기업</li><li>한화로보틱스 경남 총판</li></ul></div></section>' +
 
-    '<section class="s dark" id="calc"><div class="w two"><div><h2>얼마까지<br>지원받을 수 있나요?</h2><label class="rl" for="yr-range">총사업비 <b id="yr-t"></b></label><input id="yr-range" type="range" min="0.5" max="8" step="0.5" value="3"><div class="rs"><span>5천만 원</span><span>8억 원</span></div></div>' +
+    '<section class="s dark" id="calc"><div class="w two"><div><h2>얼마까지<br>지원받을 수 있나요?</h2><label class="rl" for="yr-range">총사업비 (예시) <b id="yr-t"></b></label><input id="yr-range" type="range" min="0.5" max="8" step="0.5" value="5"><div class="rs"><span>5천만 원</span><span>8억 원</span></div></div>' +
       '<div class="res"><div><span>정부지원</span><b id="yr-g"></b></div><div><span>기업부담</span><b id="yr-c"></b></div></div></div>' +
       '<div class="w"><p class="note">2026년 공고 기준, 부가세 별도. 사업비 심의에 따라 조정될 수 있습니다.</p></div></section>' +
 
