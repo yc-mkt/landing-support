@@ -4,10 +4,10 @@
  */
 (function () {
   'use strict';
-  var TARGET_PATH = '/robot';
-  var PAGE_ID = ''; // 식스샵 페이지를 만든 뒤 'page숫자' 입력
+  var TARGET_PATH = '/robot27';
+  var PAGE_ID = 'page2768172'; // 식스샵 /robot27
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261201-08';
+  var VER = '20261203-01';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var SMART = 'https://www.ycgroup.co.kr/smart-factory-2027';
