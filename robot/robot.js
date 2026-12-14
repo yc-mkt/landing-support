@@ -7,7 +7,7 @@
   var TARGET_PATH = '/robot27';
   var PAGE_ID = 'page2768172'; // 식스샵 /robot27
   var HOST_ID = 'yc-robot-root';
-  var VER = '20261214-01';
+  var VER = '20261214-02';
   var BASE = (document.currentScript && document.currentScript.src || 'https://yc-mkt.github.io/landing-support/robot/robot.js').replace(/robot\.js.*$/, '');
   var FORM = 'https://wkf.ms/4i5fr8k';
   var SMART = 'https://www.ycgroup.co.kr/smart-factory-2027';
@@ -96,7 +96,7 @@
     '<section class="s alt"><div class="w"><h2>진단부터 완료보고까지 한 팀으로</h2><ol class="step"><li><b>현장 진단</b>공정과 작업 시간을 보고 로봇 적용 판단</li><li><b>사전 검증</b>ENCY Robot · ENCY Hyper로 동선·간섭·작업 시간 시뮬레이션</li><li><b>설계·구축</b>그리퍼·지그·전장·안전설비와 현장 설치</li><li><b>사업 관리</b>사업계획서, 정산, 완료보고</li></ol></div></section>' +
 
     '<section class="s"><div class="w"><h2>2027년 일정</h2><div class="tb"><table>' + rows([
-      ['접수', '2026년 12월 11일 ~ 2027년 1월 21일(목) 17시'], ['사업설명회', '12/14 대구 · 12/15 안산 · 12/16 부산 · 12/17 대전 · 12/18 광주'], ['평가', '서류 검토 → 서면평가 → 발표평가 → 현장평가·사업비 심의'], ['구축 기간', '협약일 ~ 2027년 11월'], ['의무', '관련 교육 1회 이상 수료']
+      ['접수', '2026년 12월 11일 ~ 2027년 1월 21일(목) 17시'], ['평가', '서류 검토 → 서면평가 → 발표평가 → 현장평가·사업비 심의'], ['구축 기간', '협약일 ~ 2027년 11월'], ['의무', '관련 교육 1회 이상 수료']
     ]) + '</table></div><h3 class="mt">미리 준비할 서류</h3><ul class="tags"><li>공장등록증 (로봇 설치 장소)</li><li>2024·2025년 재무제표</li><li>사업자등록증명원</li><li>국세·지방세 완납증명</li><li>기업규모 확인서</li><li>견적서·비교견적</li><li>공정 동영상 (2분 이내)</li></ul><p class="note"><a href="' + NOTICE + '" target="_blank" rel="noopener">2027년 공고 원문 보기</a></p></div></section>' +
 
     '<section class="s faq"><div class="w"><h2>자주 묻는 질문</h2>' + FAQ.map(function (f) { return '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>'; }).join('') + '</div></section>' +
