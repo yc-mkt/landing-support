@@ -86,7 +86,7 @@
 
     '<section class="s" id="hyper"><div class="w"><p class="kick">ENCY Hyper</p><h2>로봇을 화면에서 만들고,<br>현장에서 바로 움직입니다</h2><div class="three">' +
       HYPER.map(function (x) { return '<div class="box"><h3>' + x[0] + '</h3><p>' + x[1] + '</p></div>'; }).join('') +
-    '</div><p class="note">ENCY Hyper: ENCY Software의 로봇 디지털트윈·실시간 제어 SW, YC 국내 총판 · 가점 항목 지능형 공정모델 중 「디지털트윈 기반 온라인 티칭 혼류생산 표준공정모델」 연계 검토 가능</p><div class="c">' + cta('ENCY Hyper 구성 상담하기') + '</div></div></section>' +
+    '</div><p class="note">ENCY Hyper: ENCY Software의 로봇 디지털트윈·실시간 제어 SW, YC 국내 총판 · 가점 항목 지능형 공정모델 중 「디지털트윈 기반의 온라인 티칭을 적용한 혼류생산 표준공정모델」 연계 검토 가능</p><div class="c">' + cta('ENCY Hyper 구성 상담하기') + '</div></div></section>' +
 
     '<section class="s"><div class="w"><h2>우리 공장도 신청할 수 있을까?</h2><div class="chk">' +
       CHECK.map(function (t, i) { return '<label for="yr-c' + i + '"><input type="checkbox" id="yr-c' + i + '"><span>' + t + '</span></label>'; }).join('') +
@@ -101,7 +101,7 @@
 
     '<section class="s faq"><div class="w"><h2>자주 묻는 질문</h2>' + FAQ.map(function (f) { return '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>'; }).join('') + '</div></section>' +
 
-    '<section class="s alt" id="smart"><div class="w"><p class="kick">로봇과 함께 준비</p><h2>스마트공장도<br>동시에 받을 수 있습니다</h2><div class="three two2"><div class="box"><h3>로봇활용 제조혁신</h3><p class="big">최대 2.5억 원</p><p>로봇, 주변설비, 전기·안전설비</p></div><div class="box"><h3>스마트공장 구축지원</h3><p class="big">최대 2억 원</p><p>Smart Line(MES), 현장 단말, 설비 연동</p><p><a class="sub-btn" data-smart href="' + SMART + '" target="_blank" rel="noopener">2027 스마트공장 지원사업 보기</a></p></div></div><p class="note">2027년 로봇사업·스마트공장 공고 기준. 같은 설비·SW는 중복 편성할 수 없습니다.</p></div></section>' +
+    '<section class="s alt" id="smart"><div class="w"><p class="kick">로봇과 함께 준비</p><h2>스마트공장도<br>동시에 받을 수 있습니다</h2><div class="three two2"><div class="box"><h3>로봇활용 제조혁신</h3><p class="big">최대 2.5억 원</p><p>로봇, 주변설비, 전기·안전설비</p></div><div class="box"><h3>스마트공장 구축지원</h3><p class="big">최대 2억 원</p><p>Smart Line(MES), 현장 단말, 설비 연동</p><p><a class="sub-btn" data-smart href="' + SMART + '" target="_blank" rel="noopener">2027 스마트공장 지원사업 보기</a></p></div></div><p class="note">2027년 로봇사업·스마트공장 공고 기준. 이미 지원받은 내용과 유사·중복되면 제외됩니다.</p></div></section>' +
 
     '<section class="s end"><div class="w"><h2>우리 공정에 맞는 로봇,<br>먼저 확인하세요</h2>' + cta('로봇 진단 신청', 'inv') + '<p class="tel">문의 010-8698-1235 · hyj@ycgroup.co.kr</p></div></section>' +
     '<div class="mob">' + cta('로봇 진단 신청') + '</div>';
