@@ -56,7 +56,7 @@
     return '' +
     '<div class="bar"><div class="w">2027 로봇활용 제조혁신 지원사업 공고 <span>접수 마감 2027년 1월 21일(목) 17시</span></div></div>' +
     '<section class="hero"><img src="' + BASE + 'img/hero.jpg" alt="협동로봇 두 대가 강관을 용접하는 현장"><div class="shade"></div><div class="w hero-in">' +
-      '<p class="kick">2027년 공고 시작 · 191개 내외 선정</p><h1>2027 로봇활용 제조혁신<br>지원사업, 지금 신청하세요</h1>' +
+      '<p class="kick">2027년 공고 시작 · 191개 내외 선정</p><h1>2027 로봇활용 제조혁신 지원사업,<br>지금 신청하세요</h1>' +
       '<p class="sub">로봇 도입비 정부지원 최대 2.5억 원.<br>1월 21일 마감 전, 우리 공정에 맞는 구성부터 상담받으세요.</p>' +
       cta('우리 공정 로봇 진단 신청', 'inv') +
       '<dl class="nums"><div><dt>과제당 정부지원</dt><dd>최대 2.5억</dd></div><div><dt>총사업비 대비</dt><dd>최대 50%</dd></div><div><dt>접수 마감</dt><dd>1월 21일</dd></div></dl>' +
